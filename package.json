@@ -7,7 +7,10 @@
     "build": "next build",
     "start": "next start -p 3000",
     "lint": "next lint",
-    "playwright": "playwright test --ui"
+    "playwright": "playwright test --ui",
+    "test:e2e": "playwright test tests/e2e",
+    "test:integration": "playwright test tests/integration",
+    "test:ui": "playwright test"
   },
   "dependencies": {
     "@emotion/react": "^11.14.0",

@@ -1,0 +1,223 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\fariya.wani\\source\\repos\\qa-tech-test-nextjs\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\fariya.wani\\source\\repos\\qa-tech-test-nextjs\\tests\\Api.HttpTests\\ImageApiDeleteTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:tests\\Api.HttpTests\\ImageApiDeleteTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\fariya.wani\\source\\repos\\qa-tech-test-nextjs\\tests\\Api.HttpTests\\ImageApiIntegrationTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:tests\\Api.HttpTests\\ImageApiIntegrationTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\fariya.wani\\source\\repos\\qa-tech-test-nextjs\\tests\\Api.HttpTests\\Clients\\ImagesApiClient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:tests\\Api.HttpTests\\Clients\\ImagesApiClient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\fariya.wani\\source\\repos\\qa-tech-test-nextjs\\tests\\Api.HttpTests\\Fixtures\\ApiClientFixture.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:tests\\Api.HttpTests\\Fixtures\\ApiClientFixture.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\fariya.wani\\source\\repos\\qa-tech-test-nextjs\\tests\\Api.HttpTests\\ImageApiGetTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:tests\\Api.HttpTests\\ImageApiGetTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\fariya.wani\\source\\repos\\qa-tech-test-nextjs\\tests\\Api.HttpTests\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:tests\\Api.HttpTests\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\fariya.wani\\source\\repos\\qa-tech-test-nextjs\\tests\\Api.HttpTests\\ImageApiPostTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:tests\\Api.HttpTests\\ImageApiPostTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\fariya.wani\\source\\repos\\qa-tech-test-nextjs\\tests\\Api.HttpTests\\Builders\\ImageRequestBuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:tests\\Api.HttpTests\\Builders\\ImageRequestBuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\fariya.wani\\source\\repos\\qa-tech-test-nextjs\\tests\\Api.HttpTests\\Models\\ImageDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:tests\\Api.HttpTests\\Models\\ImageDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\fariya.wani\\source\\repos\\qa-tech-test-nextjs\\tests\\Api.HttpTests\\ImagesApiTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:tests\\Api.HttpTests\\ImagesApiTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 25,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 375,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{bdada759-5db7-402f-96e3-402b17c8c5b4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{5da8d69b-058a-4294-a87a-f4f7ae2983b3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{bdada759-5db7-402f-96e3-402b17c8c5b4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ImageRequestBuilder.cs",
+              "DocumentMoniker": "C:\\Users\\fariya.wani\\source\\repos\\qa-tech-test-nextjs\\tests\\Api.HttpTests\\Builders\\ImageRequestBuilder.cs",
+              "RelativeDocumentMoniker": "tests\\Api.HttpTests\\Builders\\ImageRequestBuilder.cs",
+              "ToolTip": "C:\\Users\\fariya.wani\\source\\repos\\qa-tech-test-nextjs\\tests\\Api.HttpTests\\Builders\\ImageRequestBuilder.cs",
+              "RelativeToolTip": "tests\\Api.HttpTests\\Builders\\ImageRequestBuilder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T14:04:27.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ImageApiPostTests.cs",
+              "DocumentMoniker": "C:\\Users\\fariya.wani\\source\\repos\\qa-tech-test-nextjs\\tests\\Api.HttpTests\\ImageApiPostTests.cs",
+              "RelativeDocumentMoniker": "tests\\Api.HttpTests\\ImageApiPostTests.cs",
+              "ToolTip": "C:\\Users\\fariya.wani\\source\\repos\\qa-tech-test-nextjs\\tests\\Api.HttpTests\\ImageApiPostTests.cs",
+              "RelativeToolTip": "tests\\Api.HttpTests\\ImageApiPostTests.cs",
+              "ViewState": "AgIAAJoAAAAAAAAAAAAkwLIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T14:04:04.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ImageApiDeleteTests.cs",
+              "DocumentMoniker": "C:\\Users\\fariya.wani\\source\\repos\\qa-tech-test-nextjs\\tests\\Api.HttpTests\\ImageApiDeleteTests.cs",
+              "RelativeDocumentMoniker": "tests\\Api.HttpTests\\ImageApiDeleteTests.cs",
+              "ToolTip": "C:\\Users\\fariya.wani\\source\\repos\\qa-tech-test-nextjs\\tests\\Api.HttpTests\\ImageApiDeleteTests.cs",
+              "RelativeToolTip": "tests\\Api.HttpTests\\ImageApiDeleteTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T14:03:52.932Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ImageApiIntegrationTests.cs",
+              "DocumentMoniker": "C:\\Users\\fariya.wani\\source\\repos\\qa-tech-test-nextjs\\tests\\Api.HttpTests\\ImageApiIntegrationTests.cs",
+              "RelativeDocumentMoniker": "tests\\Api.HttpTests\\ImageApiIntegrationTests.cs",
+              "ToolTip": "C:\\Users\\fariya.wani\\source\\repos\\qa-tech-test-nextjs\\tests\\Api.HttpTests\\ImageApiIntegrationTests.cs",
+              "RelativeToolTip": "tests\\Api.HttpTests\\ImageApiIntegrationTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T14:03:43.686Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ImagesApiClient.cs",
+              "DocumentMoniker": "C:\\Users\\fariya.wani\\source\\repos\\qa-tech-test-nextjs\\tests\\Api.HttpTests\\Clients\\ImagesApiClient.cs",
+              "RelativeDocumentMoniker": "tests\\Api.HttpTests\\Clients\\ImagesApiClient.cs",
+              "ToolTip": "C:\\Users\\fariya.wani\\source\\repos\\qa-tech-test-nextjs\\tests\\Api.HttpTests\\Clients\\ImagesApiClient.cs",
+              "RelativeToolTip": "tests\\Api.HttpTests\\Clients\\ImagesApiClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T13:58:47.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ApiClientFixture.cs",
+              "DocumentMoniker": "C:\\Users\\fariya.wani\\source\\repos\\qa-tech-test-nextjs\\tests\\Api.HttpTests\\Fixtures\\ApiClientFixture.cs",
+              "RelativeDocumentMoniker": "tests\\Api.HttpTests\\Fixtures\\ApiClientFixture.cs",
+              "ToolTip": "C:\\Users\\fariya.wani\\source\\repos\\qa-tech-test-nextjs\\tests\\Api.HttpTests\\Fixtures\\ApiClientFixture.cs",
+              "RelativeToolTip": "tests\\Api.HttpTests\\Fixtures\\ApiClientFixture.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T13:58:42.54Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ImageApiGetTests.cs",
+              "DocumentMoniker": "C:\\Users\\fariya.wani\\source\\repos\\qa-tech-test-nextjs\\tests\\Api.HttpTests\\ImageApiGetTests.cs",
+              "RelativeDocumentMoniker": "tests\\Api.HttpTests\\ImageApiGetTests.cs",
+              "ToolTip": "C:\\Users\\fariya.wani\\source\\repos\\qa-tech-test-nextjs\\tests\\Api.HttpTests\\ImageApiGetTests.cs",
+              "RelativeToolTip": "tests\\Api.HttpTests\\ImageApiGetTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T13:58:38.557Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ImageDto.cs",
+              "DocumentMoniker": "C:\\Users\\fariya.wani\\source\\repos\\qa-tech-test-nextjs\\tests\\Api.HttpTests\\Models\\ImageDto.cs",
+              "RelativeDocumentMoniker": "tests\\Api.HttpTests\\Models\\ImageDto.cs",
+              "ToolTip": "C:\\Users\\fariya.wani\\source\\repos\\qa-tech-test-nextjs\\tests\\Api.HttpTests\\Models\\ImageDto.cs",
+              "RelativeToolTip": "tests\\Api.HttpTests\\Models\\ImageDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T14:04:30.072Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\fariya.wani\\source\\repos\\qa-tech-test-nextjs\\tests\\Api.HttpTests\\appsettings.json",
+              "RelativeDocumentMoniker": "tests\\Api.HttpTests\\appsettings.json",
+              "ToolTip": "C:\\Users\\fariya.wani\\source\\repos\\qa-tech-test-nextjs\\tests\\Api.HttpTests\\appsettings.json",
+              "RelativeToolTip": "tests\\Api.HttpTests\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-25T13:58:07.756Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ImagesApiTests.cs",
+              "DocumentMoniker": "C:\\Users\\fariya.wani\\source\\repos\\qa-tech-test-nextjs\\tests\\Api.HttpTests\\ImagesApiTests.cs",
+              "RelativeDocumentMoniker": "tests\\Api.HttpTests\\ImagesApiTests.cs",
+              "ToolTip": "C:\\Users\\fariya.wani\\source\\repos\\qa-tech-test-nextjs\\tests\\Api.HttpTests\\ImagesApiTests.cs",
+              "RelativeToolTip": "tests\\Api.HttpTests\\ImagesApiTests.cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAhwHkAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T13:53:03.066Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

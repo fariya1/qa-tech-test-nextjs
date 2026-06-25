@@ -81,6 +81,7 @@ export const MainApp: FC = () => {
         >
           <Box padding={"20px"}>
             <Input
+              data-testid="home-search-input"
               id="input"
               placeholder="Search"
               onChange={(input) => setSearch(input.target.value)}
@@ -113,6 +114,7 @@ export const MainApp: FC = () => {
 
             <FormControl sx={{ m: 1, width: 100 }}>
               <Select
+                data-testid="keyword-select"
                 fullWidth
                 multiple
                 label="Keyword"
@@ -136,10 +138,10 @@ export const MainApp: FC = () => {
         alignItems="center"
         minHeight="100vh"
       >
-        <ImageList cols={4} gap={30}>
+        <ImageList data-testid="image-list" cols={4} gap={30}>
           {listOfImages.map((item) => {
             return (
-              <ImageListItem key={item.Id}>
+              <ImageListItem key={item.Id} data-testid="image-card">
                 <img
                   srcSet={`${item.Image}`}
                   src={`${item.Image}`}

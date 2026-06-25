@@ -1,0 +1,147 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\fariya.wani\\source\\repos\\qa-tech-test-nextjs\\tests\\Api.HttpTests\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{61050BEF-4A41-C221-689C-8B247E5DAC41}|Api.HttpTests.csproj|c:\\users\\fariya.wani\\source\\repos\\qa-tech-test-nextjs\\tests\\api.httptests\\builders\\imagerequestbuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61050BEF-4A41-C221-689C-8B247E5DAC41}|Api.HttpTests.csproj|solutionrelative:builders\\imagerequestbuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61050BEF-4A41-C221-689C-8B247E5DAC41}|Api.HttpTests.csproj|c:\\users\\fariya.wani\\source\\repos\\qa-tech-test-nextjs\\tests\\api.httptests\\imageapideletetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61050BEF-4A41-C221-689C-8B247E5DAC41}|Api.HttpTests.csproj|solutionrelative:imageapideletetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61050BEF-4A41-C221-689C-8B247E5DAC41}|Api.HttpTests.csproj|c:\\users\\fariya.wani\\source\\repos\\qa-tech-test-nextjs\\tests\\api.httptests\\imageapigettests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61050BEF-4A41-C221-689C-8B247E5DAC41}|Api.HttpTests.csproj|solutionrelative:imageapigettests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61050BEF-4A41-C221-689C-8B247E5DAC41}|Api.HttpTests.csproj|c:\\users\\fariya.wani\\source\\repos\\qa-tech-test-nextjs\\tests\\api.httptests\\clients\\imagesapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61050BEF-4A41-C221-689C-8B247E5DAC41}|Api.HttpTests.csproj|solutionrelative:clients\\imagesapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61050BEF-4A41-C221-689C-8B247E5DAC41}|Api.HttpTests.csproj|c:\\users\\fariya.wani\\source\\repos\\qa-tech-test-nextjs\\tests\\api.httptests\\fixtures\\apiclientfixture.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61050BEF-4A41-C221-689C-8B247E5DAC41}|Api.HttpTests.csproj|solutionrelative:fixtures\\apiclientfixture.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 25,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 375,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{bdada759-5db7-402f-96e3-402b17c8c5b4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{5da8d69b-058a-4294-a87a-f4f7ae2983b3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{bdada759-5db7-402f-96e3-402b17c8c5b4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ImageRequestBuilder.cs",
+              "DocumentMoniker": "C:\\Users\\fariya.wani\\source\\repos\\qa-tech-test-nextjs\\tests\\Api.HttpTests\\Builders\\ImageRequestBuilder.cs",
+              "RelativeDocumentMoniker": "Builders\\ImageRequestBuilder.cs",
+              "ToolTip": "C:\\Users\\fariya.wani\\source\\repos\\qa-tech-test-nextjs\\tests\\Api.HttpTests\\Builders\\ImageRequestBuilder.cs",
+              "RelativeToolTip": "Builders\\ImageRequestBuilder.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAEwCkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T17:45:41.982Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ImageApiGetTests.cs",
+              "DocumentMoniker": "C:\\Users\\fariya.wani\\source\\repos\\qa-tech-test-nextjs\\tests\\Api.HttpTests\\ImageApiGetTests.cs",
+              "RelativeDocumentMoniker": "ImageApiGetTests.cs",
+              "ToolTip": "C:\\Users\\fariya.wani\\source\\repos\\qa-tech-test-nextjs\\tests\\Api.HttpTests\\ImageApiGetTests.cs",
+              "RelativeToolTip": "ImageApiGetTests.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAawGMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T17:45:04.333Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ImageApiDeleteTests.cs",
+              "DocumentMoniker": "C:\\Users\\fariya.wani\\source\\repos\\qa-tech-test-nextjs\\tests\\Api.HttpTests\\ImageApiDeleteTests.cs",
+              "RelativeDocumentMoniker": "ImageApiDeleteTests.cs",
+              "ToolTip": "C:\\Users\\fariya.wani\\source\\repos\\qa-tech-test-nextjs\\tests\\Api.HttpTests\\ImageApiDeleteTests.cs",
+              "RelativeToolTip": "ImageApiDeleteTests.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAmwBkAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T17:37:14.786Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ImagesApiClient.cs",
+              "DocumentMoniker": "C:\\Users\\fariya.wani\\source\\repos\\qa-tech-test-nextjs\\tests\\Api.HttpTests\\Clients\\ImagesApiClient.cs",
+              "RelativeDocumentMoniker": "Clients\\ImagesApiClient.cs",
+              "ToolTip": "C:\\Users\\fariya.wani\\source\\repos\\qa-tech-test-nextjs\\tests\\Api.HttpTests\\Clients\\ImagesApiClient.cs",
+              "RelativeToolTip": "Clients\\ImagesApiClient.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAASwD8AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T17:25:26.934Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApiClientFixture.cs",
+              "DocumentMoniker": "C:\\Users\\fariya.wani\\source\\repos\\qa-tech-test-nextjs\\tests\\Api.HttpTests\\Fixtures\\ApiClientFixture.cs",
+              "RelativeDocumentMoniker": "Fixtures\\ApiClientFixture.cs",
+              "ToolTip": "C:\\Users\\fariya.wani\\source\\repos\\qa-tech-test-nextjs\\tests\\Api.HttpTests\\Fixtures\\ApiClientFixture.cs",
+              "RelativeToolTip": "Fixtures\\ApiClientFixture.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T17:24:28.521Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

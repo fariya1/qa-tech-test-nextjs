@@ -36,8 +36,8 @@ export const Form: FC<FormProps> = ({ open, setOpen }) => {
     setOpen(false);
   };
 
-  const handleSubmit = () => {
-    AddImage(value);
+  const handleSubmit = async () => {
+    await AddImage(value);
     location.reload();
   };
 
